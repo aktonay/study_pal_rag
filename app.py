@@ -8,6 +8,8 @@ from rag_pipeline_components import EnhancedRAGPipeline  # ✅ Corrected import
 import json
 from datetime import datetime
 
+import utils.transport
+import utils.session
 # Load environment variables
 load_dotenv()
 
